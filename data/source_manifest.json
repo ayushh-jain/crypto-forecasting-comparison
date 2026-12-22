@@ -1,0 +1,35 @@
+{
+  "source": "Coin Metrics Community Data (CC BY-NC 4.0)",
+  "assets": [
+    {
+      "asset": "BTC",
+      "source_url": "https://raw.githubusercontent.com/coinmetrics/data/master/csv/btc.csv",
+      "archive_sha256": "06495ff8e643432e6948b7b4686ce44fc106217287dabdc1b38351d9ddec46c3",
+      "filtered_sha256": "e34495adb73bef270de4d35fe7ed9f4d4ef924b4c0178eea3eac8e541e8d3e84",
+      "rows": 1827,
+      "first_date": "2020-01-01",
+      "last_date": "2024-12-31",
+      "retrieved_utc": "2026-12-22T10:23:20.155425+00:00"
+    },
+    {
+      "asset": "ETH",
+      "source_url": "https://raw.githubusercontent.com/coinmetrics/data/master/csv/eth.csv",
+      "archive_sha256": "46b18f3df967405374b1f6ee8a3d11ee1b7a5b176ac9fb4342caf6bf8648f2cc",
+      "filtered_sha256": "5bbe1c8428459081ad900fbfb3e71fbbc7a9f81cf8e3b3e00dd9a0b9bc9bea96",
+      "rows": 1827,
+      "first_date": "2020-01-01",
+      "last_date": "2024-12-31",
+      "retrieved_utc": "2026-12-22T10:23:20.299683+00:00"
+    },
+    {
+      "asset": "LTC",
+      "source_url": "https://raw.githubusercontent.com/coinmetrics/data/master/csv/ltc.csv",
+      "archive_sha256": "a47defa0eae5c5e39b7f4b4392a309d32daffb271f4cfd8e5d2c915dcc009a6e",
+      "filtered_sha256": "5849fc2cb4006bb970ed8f6b285201c68e1c1fff0575df151003cdd371a0b950",
+      "rows": 1827,
+      "first_date": "2020-01-01",
+      "last_date": "2024-12-31",
+      "retrieved_utc": "2026-12-22T10:23:20.098164+00:00"
+    }
+  ]
+}
