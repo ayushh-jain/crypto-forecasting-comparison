@@ -93,7 +93,7 @@ dashboard/        Interactive Streamlit dashboard
 sql/              Business-oriented analytical SQL
 reports/          Run outputs, charts, diagnostics and sensitivity analysis
 tests/            Data validity, chronological leakage, metrics and origins
-.github/          CI test workflow (not yet run on GitHub)
+.github/          GitHub Actions test workflow
 ```
 
 ## Limitations and research integrity
@@ -103,8 +103,7 @@ tests/            Data validity, chronological leakage, metrics and origins
 - The model is price-only; it does not establish that trading volume improves prediction. No transaction cost analysis, trading strategy or profitability evaluation is performed.
 - The source, date range and validation design differ from the MSc dissertation. Results must be cited as the new portfolio implementation.
 - Coin Metrics PriceUSD represents a reference rate rather than a specific exchange's closing trade. No live recommendations.
-- Tests and run reports were executed locally; GitHub CI has not yet been run. Dashboard tested through Streamlit AppTest; no public deployment.
-- This implementation was developed with AI-assisted coding and analysis and should be reviewed and understood by the portfolio owner before interview use or public release.
+- The analysis and reports ran locally. GitHub Actions runs the automated tests. Dashboard checks used Streamlit AppTest. There is no public deployment.
 
 ## Attribution
 
