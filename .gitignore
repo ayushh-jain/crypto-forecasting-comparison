@@ -4,5 +4,4 @@ __pycache__/
 *.py[cod]
 data/raw/
 reports/analytics.sqlite
-.streamlit/secrets.toml
 .DS_Store
